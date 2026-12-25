@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#58cc02">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Duolingo Demo</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="splash" class="splash" aria-label="Se încarcă">
+    <div class="brand">duolingo</div>
+    <div class="loading-dots"><i></i><i></i><i></i></div>
+  </section>
+
+  <main id="app" class="app hidden">
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <header class="topbar">
+      <button class="avatar" aria-label="Profil" data-action="Profil"><span>🦉</span><b>✦</b></button>
+      <div class="stat"><span class="flag">🇪🇸</span><strong>13,5</strong></div>
+      <div class="stat streak"><span class="flame">🔥</span><strong>749</strong></div>
+      <div class="stat gems"><span class="gem">▣</span><strong>19</strong></div>
+    </header>
+
+    <section class="chapter">
+      <div class="ice-cap"></div>
+      <div class="chapter-copy">
+        <small>CAPITOLUL 2, SECȚIUNEA 11</small>
+        <strong>Folosește articole nehotărâte</strong>
+      </div>
+      <button class="chapter-list" aria-label="Lista lecțiilor" data-action="Lista lecțiilor">☷</button>
+    </section>
+
+    <div class="map-area">
+      <div class="helper">🎁<span>4 zile</span></div>
+      <div class="mascot">🦉</div>
+      <div class="stars">★ ★ ★</div>
+      <button class="lesson video" data-action="Lecție video" aria-label="Lecție video"><span>▣</span></button>
+      <button class="lesson book" data-action="Lecție de citire" aria-label="Lecție de citire"><span>▤</span></button>
+      <button class="lesson headphones" data-action="Lecție audio" aria-label="Lecție audio"><span>◖))</span></button>
+      <button class="lesson active" data-action="Lecția curentă" aria-label="Lecția curentă"><span>♟</span></button>
+      <button class="locked lock-one" data-action="Lecție blocată" aria-label="Lecție blocată">♙</button>
+      <button class="chest" data-action="Cufăr" aria-label="Cufăr">▣</button>
+      <button class="locked lock-two" data-action="Lecție blocată" aria-label="Lecție blocată">♙</button>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Navigare principală">
+      <button class="selected" data-action="Acasă" aria-label="Acasă">🏠</button>
+      <button data-action="Cursuri" aria-label="Cursuri">🚩</button>
+      <button data-action="Clasament" aria-label="Clasament">🏆</button>
+      <button data-action="Provocări" aria-label="Provocări">💟</button>
+      <button data-action="Magazin" aria-label="Magazin">🦎</button>
+      <button data-action="Mai multe" aria-label="Mai multe">•••</button>
+    </nav>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
